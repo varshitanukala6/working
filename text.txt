@@ -1,0 +1,1 @@
+echo "This a new file created from terminal"
